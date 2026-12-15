@@ -1,70 +1,170 @@
-# Getting Started with Create React App
+# 🌦️ Weatherly 2.0 – Weather Intelligence Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive weather dashboard built with **React.js** and the **OpenWeatherMap API**. Weatherly provides real-time weather information, forecasts, atmospheric insights, and location-based weather updates through an elegant dashboard.
 
-## Available Scripts
+<p align="center">
+  <strong>Discover the weather. Understand your atmosphere.</strong>
+</p>
 
-In the project directory, you can run:
+## 🚀 Live Demo
 
-### `npm start`
+**[Visit Weatherly – Live Application](https://weather-report-opal.vercel.app/)**
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 📌 Project Overview
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Weatherly is a weather intelligence dashboard designed to make weather information accessible and easy to understand. Users can search for cities worldwide, check current weather conditions, explore upcoming forecasts, and monitor important atmospheric metrics.
 
-### `npm test`
+The application features a modern black and neon-green interface with responsive layouts for desktop and mobile devices.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## ✨ Features
 
-### `npm run build`
+- **Live Weather Updates** – View current temperature and weather conditions.
+- **City Search** – Search for weather information in cities around the world.
+- **Current Location** – Detect your location using browser geolocation.
+- **Temperature Conversion** – Switch between Celsius and Fahrenheit.
+- **Weather Insights** – View feels-like temperature, humidity, wind speed, pressure, visibility, and cloud coverage.
+- **Five-Day Forecast** – Explore upcoming daily weather conditions.
+- **Hourly Forecast** – View upcoming temperature and precipitation probability.
+- **Weather Analytics** – Visualize forecast information through interactive-style charts.
+- **Sunrise & Sunset** – Check local sunrise and sunset times.
+- **Favourite Locations** – Save and manage frequently checked cities.
+- **Recent Searches** – Quickly revisit previously searched locations.
+- **Responsive Design** – Optimized for different screen sizes.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🛠️ Technologies Used
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Application logic |
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive design |
+| Axios | API requests |
+| OpenWeatherMap API | Weather information |
+| Local Storage | Saved locations and recent searches |
+| Git & GitHub | Version control |
+| Vercel | Application deployment |
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📂 Project Structure
 
-### `npm run eject`
+```text
+weather-report/
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   │   ├── Weather.js
+│   │   └── Weather.css
+│   │
+│   ├── App.js
+│   ├── App.css
+│   ├── index.js
+│   └── index.css
+│
+├── .env
+├── .gitignore
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## ⚙️ Installation and Setup
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Follow these steps to run Weatherly locally.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+**1. Clone the repository**
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+git clone https://github.com/Thamizh-25/weather-report.git
+```
 
-## Learn More
+**2. Navigate to the project folder**
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+cd weather-report
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+**3. Install dependencies**
 
-### Code Splitting
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+**4. Configure the API key**
 
-### Analyzing the Bundle Size
+Create a `.env` file in the project root directory and add:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```env
+REACT_APP_WEATHER_API_KEY=your_openweathermap_api_key
+```
 
-### Making a Progressive Web App
+Get an API key from [OpenWeatherMap](https://openweathermap.org/api).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+**5. Start the application**
 
-### Advanced Configuration
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Open your browser and visit:
 
-### Deployment
+```text
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 🌐 API Integration
 
-### `npm run build` fails to minify
+Weatherly uses the OpenWeatherMap API to retrieve weather information.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+The application integrates:
+
+- Current Weather API – Retrieves current weather conditions.
+- 5 Day / 3 Hour Forecast API – Provides upcoming forecast information.
+
+API requests are handled using Axios.
+
+## 🎨 UI Design
+
+Weatherly uses a modern dark interface with a distinctive colour palette.
+
+| Colour | Hex Code | Usage |
+|---|---|---|
+| Midnight Black | `#080B09` | Main background |
+| Neon Green | `#00E676` | Primary accent |
+| Crimson Red | `#FF334F` | Secondary accent |
+| Charcoal | `#111713` | Dashboard cards |
+| White | `#F4F7F4` | Main text |
+
+## 🔒 Environment Variables
+
+The API key is configured through the `.env` file.
+
+**Important:** Never commit your `.env` file or expose your API key in public repositories. The `.gitignore` file should exclude environment files.
+
+For production applications, consider routing API requests through a backend to avoid exposing API credentials in frontend code.
+
+## 🚀 Deployment
+
+Weatherly is deployed using Vercel.
+
+**Live Application:**  
+https://weather-report-opal.vercel.app/
+
+## 👨‍💻 Developer
+
+**Thamizh Selvan C**
+
+- GitHub: [@Thamizh-25](https://github.com/Thamizh-25)
+- Project Repository: [weather-report](https://github.com/Thamizh-25/weather-report)
+
+## 📄 License
+
+This project is developed for educational and portfolio purposes.
+
+---
+
+<p align="center">
+  <strong>Weatherly 2.0 – Weather Intelligence Dashboard</strong><br/>
+  Built with React.js ❤️
+</p>
