@@ -1,23 +1,81 @@
 
+/* =========================================
+   WEATHERLY - GLOBAL STYLES
+========================================= */
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-body {
-  font-family: "Segoe UI", Arial, sans-serif;
-  background: #080d1a;
-  color: #ffffff;
+html {
   min-width: 320px;
+  scroll-behavior: smooth;
+  background: #080b09;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #080b09;
+  color: #f4f7f4;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 button,
-input {
-  font-family: inherit;
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #00e676;
+  outline-offset: 3px;
 }
 
 ::selection {
-  background: #3b82f6;
-  color: white;
+  background: #00e676;
+  color: #07140b;
+}
+
+/* Custom scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080b09;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #26372b;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00a957;
+}
+
+/* Remove default image spacing */
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Prevent horizontal overflow */
+
+#root {
+  min-height: 100vh;
+  width: 100%;
 }
